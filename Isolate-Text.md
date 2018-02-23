@@ -1,1 +1,2 @@
-.
+A very primitive tool, takes an BMP image as an input, and text color, desired text color, and desired background color as predefined arguements.
+Then it attempts to completely remove background, recolor the text to desired color, and then recolor the background.
