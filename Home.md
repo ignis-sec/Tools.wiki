@@ -1,7 +1,7 @@
 ### These are some small tools i created for mainly my own use and amusement.
 # Contents are:
 
-###  [1. Brainfuck Interpreter](github.com/FlameOfIgnis/Tools/wiki/Brainfuck-Interpreter)
+###  [1. Brainfuck Interpreter](https://github.com/FlameOfIgnis/Tools/wiki/Brainfuck-Interpreter)
 ###  [2. Easy ADT](https://github.com/FlameOfIgnis/Tools/wiki/Easy-ADT)
 ###  [3. Easy SORT](https://github.com/FlameOfIgnis/Tools/wiki/Easy-Sort)
 ###  [4. Hotspot](https://github.com/FlameOfIgnis/Tools/wiki/Hotspot)
