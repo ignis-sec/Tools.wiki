@@ -1,1 +1,1 @@
-.
+Simple prime finding application that is using Sieve of Eratosthenes.
