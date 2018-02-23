@@ -1,1 +1,1 @@
-.
+My implementation of some simple Abstract Data types that have helped me through the course CNG 213, Data structures.
